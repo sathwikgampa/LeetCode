@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sathwikgampa/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0560-subarray-sum-equals-k](https://github.com/sathwikgampa/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0912-sort-an-array](https://github.com/sathwikgampa/LeetCode/tree/master/0912-sort-an-array) |
+| [1672-richest-customer-wealth](https://github.com/sathwikgampa/LeetCode/tree/master/1672-richest-customer-wealth) |
 ## Two Pointers
 |  |
 | ------- |
@@ -90,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/sathwikgampa/LeetCode/tree/master/0912-sort-an-array) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/sathwikgampa/LeetCode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
