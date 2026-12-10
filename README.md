@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sathwikgampa/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0042-trapping-rain-water](https://github.com/sathwikgampa/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0054-spiral-matrix](https://github.com/sathwikgampa/LeetCode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/sathwikgampa/LeetCode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sathwikgampa/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0560-subarray-sum-equals-k](https://github.com/sathwikgampa/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sathwikgampa/LeetCode/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/sathwikgampa/LeetCode/tree/master/0258-add-digits) |
 ## Number Theory
 |  |
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/sathwikgampa/LeetCode/tree/master/0054-spiral-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/sathwikgampa/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/sathwikgampa/LeetCode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
