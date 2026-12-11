@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/sathwikgampa/LeetCode/tree/master/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/sathwikgampa/LeetCode/tree/master/0258-add-digits) |
 | [2235-add-two-integers](https://github.com/sathwikgampa/LeetCode/tree/master/2235-add-two-integers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sathwikgampa/LeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
